@@ -1,0 +1,39 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Unity Cache
+/[Aa]ssets/AssetStoreTools*
+/Assets/Plugins/Vuforia/
+
+# Ignore Vuforia packages (*.tgz) to avoid GitHub 100MB errors
+*.tgz
+
+# Visual Studio / Rider
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Other generated / large files
+*.apk
+*.aab
+*.unitypackage
+*.DS_Store

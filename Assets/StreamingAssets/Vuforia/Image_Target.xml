@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="image-target-coordinate-axes-stones" size="2.000000 1.400000" />
+    <ImageTarget name="museum" size="1.000000 0.997963" />
+  </Tracking>
+</QCARConfig>
